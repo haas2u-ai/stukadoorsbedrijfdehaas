@@ -240,3 +240,32 @@ button.knop:disabled{opacity:.6;cursor:wait}
 @media(max-width:820px){
  .dkop>.raster{grid-template-columns:repeat(2,minmax(0,200px));padding:24px 20px;order:-1}
 }
+
+/* Overzichten, privacy en foutpagina */
+.kopband{background:var(--licht);padding-block:clamp(36px,4.5vw,64px)}
+.kopband h1{font-size:clamp(34px,4vw,52px);max-width:20ch}
+.kopband+.grijs{padding-top:0}
+.sprong{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:26px}
+.sprong a{display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;border:2px solid var(--zwart);border-radius:4px;font-weight:700;text-decoration:none}
+.sprong a:hover{background:var(--geel)}
+.groep:not(.grijs) .dienst article,.dienst.rand article{background:var(--licht)}
+@media(min-width:821px){
+ .dienst.vier,.dienst.twee{grid-template-columns:repeat(2,1fr)}
+ .dienst.zeven article:first-child{grid-column:1/-1;flex-direction:row}
+ .dienst.zeven article:first-child img{width:60%;aspect-ratio:16/9}
+ .dienst.zeven article:first-child div{justify-content:center;padding:36px}
+ .dienst.zeven article:first-child .meer{margin-top:0}
+}
+.stappen.jaren li{grid-template-columns:150px minmax(0,17ch) 1fr}
+.stappen.jaren li::before{content:none}
+.stappen.jaren li>b{font-size:30px;line-height:1;font-weight:800}
+.lees h2{font-size:clamp(24px,2.4vw,30px);margin-top:48px}
+.lees h2:first-child{margin-top:0}
+.lees a{overflow-wrap:anywhere}
+.panden{margin-top:36px}
+.panden article{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start}
+.panden p{margin-top:10px}
+.wegwijs{margin-top:32px;max-width:560px}
+.wegwijs li{padding:6px 0}
+@media(max-width:820px){.stappen.jaren li{grid-template-columns:1fr}.stappen.jaren p{grid-column:1}}
+@media(max-width:1080px){.panden article{grid-template-columns:1fr}}

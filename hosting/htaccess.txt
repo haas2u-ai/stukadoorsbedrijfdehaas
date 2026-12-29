@@ -1,0 +1,31 @@
+# Doorverwijzingen van de oude naar de nieuwe website.
+# Pas gebruiken op de dag dat de nieuwe website de oude vervangt.
+# Hernoem dit bestand dan naar .htaccess (met de punt ervoor) en zet het in de hoofdmap van de hosting.
+# Bewaar eerst een kopie van het oude .htaccess-bestand van WordPress.
+
+ErrorDocument 404 /404.html
+Options -Indexes
+RewriteEngine On
+
+# Projecten met een nieuwe naam
+RewriteRule ^kildonkse-molen/?$ /projecten/kilsdonkse-molen.html [R=301,L]
+RewriteRule ^bartholomeuskerkje/?$ /projecten/bartholomeuskerkje-beek-ubbergen.html [R=301,L]
+RewriteRule ^bilderdijklaan-1-amersfoort/?$ /projecten/bilderdijklaan-amersfoort.html [R=301,L]
+RewriteRule ^bisschoppelijk-paleis-van-breda/?$ /projecten/bisschoppelijk-paleis-breda.html [R=301,L]
+RewriteRule ^boerenbondsmuseum/?$ /projecten/boerenbondsmuseum-gemert.html [R=301,L]
+RewriteRule ^fort-sabina/?$ /projecten/fort-sabina-heijningen.html [R=301,L]
+RewriteRule ^herengracht/?$ /projecten/herengracht-amsterdam.html [R=301,L]
+RewriteRule ^kalverstraat-65-67-amsterdam/?$ /projecten/kalverstraat-amsterdam.html [R=301,L]
+RewriteRule ^molen-de-volksvriend/?$ /projecten/molen-de-volksvriend-liessel.html [R=301,L]
+RewriteRule ^molen-nooit-gedagt/?$ /projecten/molen-nooit-gedagt-budel.html [R=301,L]
+
+# Projecten met dezelfde naam
+RewriteRule ^(abdij-van-berne|begraafplaats-molenstraat-helmond|notarishuis-grave|synagoge-veghel|van-berchenstraat-nijmegen|willem-ii-straat-tilburg)/?$ /projecten/$1.html [R=301,L]
+
+# Vaste pagina's en diensten
+RewriteRule ^(specialisme|contact|stucwerk-binnen|stucwerk-buiten|over-de-haas|in-de-media|privacy-cookies)/?$ /$1.html [R=301,L]
+RewriteRule ^(?:diensten|services)/(stucwerk-herstellen|stucwerk-repareren|stucwerk-verwijderen)/?$ /diensten/$1.html [R=301,L]
+RewriteRule ^author/ /over-de-haas.html [R=301,L]
+
+# Het artikel uit Mebest
+RewriteRule ^wp-content/uploads/2023/11/Renovatie_Hoogstraat_29_31_Broedershuis_Veghel\.pdf$ /artikelen/mebest-broederhuis-veghel.pdf [R=301,L]

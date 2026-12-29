@@ -21,7 +21,9 @@ const MAX_BYTES = 10 * 1024 * 1024;
   const soort = {
     restauratie: 'Restauratie van stucwerk',
     repareren: 'Scheuren of gaten repareren',
-    verwijderen: 'Oud stucwerk verwijderen'
+    verwijderen: 'Oud stucwerk verwijderen',
+    binnen: 'Nieuw stucwerk binnen',
+    buiten: 'Nieuw stucwerk buiten'
   }[new URLSearchParams(location.search).get('werk')];
   if (soort) {
     const vakje = [...form.querySelectorAll('[name=werk][type=checkbox]')].find(v => v.value === soort);
