@@ -12,8 +12,8 @@
 <body>
 <header><div class="w">
  <a href="#top" aria-label="Stukadoorsbedrijf de Haas, naar boven"><img src="img/logo.png" alt="Stukadoorsbedrijf de Haas"></a>
- <nav aria-label="Hoofdmenu"><a href="specialisme.html">Specialisme</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#over">Over de Haas</a><a href="https://stukadoorsbedrijfdehaas.nl/in-de-media">In de media</a><a href="#contact">Contact</a></nav>
- <details id="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="specialisme.html">Specialisme</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#over">Over de Haas</a><a href="https://stukadoorsbedrijfdehaas.nl/in-de-media">In de media</a><a href="#contact">Contact</a></nav></details>
+ <nav aria-label="Hoofdmenu"><a href="specialisme.html">Specialisme</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#over">Over de Haas</a><a href="https://stukadoorsbedrijfdehaas.nl/in-de-media">In de media</a><a href="contact.html">Contact</a></nav>
+ <details id="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="specialisme.html">Specialisme</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#over">Over de Haas</a><a href="https://stukadoorsbedrijfdehaas.nl/in-de-media">In de media</a><a href="contact.html">Contact</a></nav></details>
  <a class="knop" href="tel:+31653840563"><svg class="t" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>06 53 84 05 63</a>
 </div></header>
 
@@ -83,7 +83,7 @@
 <section class="band contact" id="contact"><div class="w">
  <div>
   <h2>Vertel ons wat er moet gebeuren</h2>
-  <p class="intro">Bel gerust, of stuur het formulier in. Heeft u foto’s van de schade of de ruimte? Mail die mee, dan kunnen wij beter inschatten wat er nodig is.</p>
+  <p class="intro">Bel gerust, of stuur het formulier in. Heeft u foto’s van de schade of de ruimte? Die kunt u meesturen via de <a href="contact.html">contactpagina</a>. Dan kunnen wij beter inschatten wat er nodig is.</p>
   <dl>
    <div><dt>Bellen</dt><dd><a href="tel:+31653840563">06 53 84 05 63</a><br><a href="tel:+31413291524">0413 29 15 24</a></dd></div>
    <div><dt>Mailen</dt><dd><a href="mailto:willemdehaas17@gmail.com">willemdehaas17@gmail.com</a></dd></div>
@@ -91,17 +91,20 @@
    <div><dt>Werkgebied</dt><dd>Noord-Brabant en daarbuiten</dd></div>
   </dl>
  </div>
- <form id="offerte" novalidate>
+ <form id="offerte" method="post" novalidate>
   <fieldset><legend>Waar gaat het om?</legend>
-   <label><input type="radio" name="soort" id="soort-offerte" checked>Ik wil een offerte</label>
-   <label><input type="radio" name="soort" id="soort-vraag">Ik heb een vraag</label></fieldset>
-  <label class="h">Naam<input id="naam" autocomplete="name"></label>
-  <label class="h">Plaats van het werk<input id="plaats" autocomplete="address-level2"></label>
-  <label class="h">Telefoon<input id="telefoon" type="tel" autocomplete="tel"></label>
-  <label class="h">E-mail<input id="email" type="email" autocomplete="email"></label>
+   <label><input type="radio" name="soort" id="soort-offerte" value="Offerteaanvraag" checked>Ik wil een offerte</label>
+   <label><input type="radio" name="soort" id="soort-vraag" value="Vraag">Ik heb een vraag</label></fieldset>
+  <label class="h">Naam<input id="naam" name="naam" autocomplete="name"></label>
+  <label class="h">Plaats van het werk<input id="plaats" name="plaats" autocomplete="address-level2"></label>
+  <label class="h">Telefoon<input id="telefoon" name="telefoon" type="tel" autocomplete="tel"></label>
+  <label class="h">E-mail<input id="email" name="email" type="email" autocomplete="email"></label>
   <p class="tip">Vul uw telefoonnummer of e-mailadres in, dan kunnen wij u bereiken.</p>
-  <label>Soort werk<select id="werk"><option>Restauratie van stucwerk</option><option>Scheuren of gaten repareren</option><option>Oud stucwerk verwijderen</option><option>Nieuw stucwerk binnen</option><option>Nieuw stucwerk buiten</option><option>Weet ik nog niet</option></select></label>
-  <label>Uw bericht<textarea id="bericht" rows="4"></textarea></label>
+  <label>Soort werk<select id="werk" name="werk"><option>Restauratie van stucwerk</option><option>Scheuren of gaten repareren</option><option>Oud stucwerk verwijderen</option><option>Nieuw stucwerk binnen</option><option>Nieuw stucwerk buiten</option><option>Weet ik nog niet</option></select></label>
+  <label>Uw bericht<textarea id="bericht" name="bericht" rows="4"></textarea></label>
+  <div class="val" aria-hidden="true"><label>Laat dit veld leeg<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <p class="tip">Wij gebruiken uw gegevens om uw aanvraag te beantwoorden. Lees onze <a href="https://stukadoorsbedrijfdehaas.nl/privacy-cookies">privacyverklaring</a>.</p>
+  <noscript><p>Het formulier werkt alleen met JavaScript. Bel of mail ons gerust.</p></noscript>
   <button class="knop">Versturen</button>
   <p id="uit" role="status"></p>
  </form>
@@ -109,21 +112,6 @@
 </main>
 <footer><div class="w"><span>© 2026 Stukadoorsbedrijf de Haas</span><a href="https://stukadoorsbedrijfdehaas.nl/privacy-cookies">Privacy en cookies</a></div></footer>
 <div class="balk"><a class="knop" href="tel:+31653840563">Bel ons</a><a class="knop" href="#contact">Offerte</a></div>
-<script>
-{
-const $=i=>document.getElementById(i),uit=$('uit'),menu=$('menu');
-// Kies alvast het soort werk als iemand van een dienstenpagina komt
-const soort={restauratie:0,repareren:1,verwijderen:2}[new URLSearchParams(location.search).get('werk')];
-if(soort!==undefined)$('werk').selectedIndex=soort;
-menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
-$('offerte').addEventListener('submit',e=>{
- e.preventDefault();
- const tel=$('telefoon').value.replace(/\D/g,'').length>=10,mail=$('email').value.trim()&&$('email').checkValidity();
- uit.className=tel||mail?'':'fout';
- uit.textContent=tel||mail?'Dit is een voorbeeld van de website. Uw bericht is niet verstuurd.':'Vul een geldig telefoonnummer of e-mailadres in.';
- if(!tel&&!mail)$('telefoon').focus();
-});
-}
-</script>
+<script src="js/formulier.js"></script>
 </body>
 </html>

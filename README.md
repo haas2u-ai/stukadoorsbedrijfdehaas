@@ -5,6 +5,9 @@ Voorbeeld van de vernieuwde website.
 - `index.html`: homepage
 - `specialisme.html`: Specialisme
 - `diensten/`: stucwerk herstellen (restauratie), repareren en verwijderen
+- `contact.html`: contactpagina met formulier en foto's
+- `js/formulier.js`: de werking van beide formulieren
+- `hosting/verstuur.php`: mailt aanvragen door, voor op de eigen hosting (werkt niet op GitHub)
 - `css/stijl.css`: de vormgeving van alle pagina's
 - `img/`: foto's en logo's
 - `fonts/`: het lettertype Public Sans
@@ -13,7 +16,10 @@ Bekijken: open `index.html` in een browser. Er is geen installatie nodig.
 
 ## Voordat dit de echte website wordt
 
-- Het formulier verstuurt nog niets. Er moet een formulierdienst of verwerking via de hosting bij.
+- De formulieren werken pas als `verstuur.php` op de hosting staat. Aansluiten via de eigen hosting:
+  1. Controleer bovenaan `hosting/verstuur.php` het adres waarop aanvragen binnenkomen.
+  2. Zet `verstuur.php` in de hoofdmap van de hosting van stukadoorsbedrijfdehaas.nl.
+  3. Verstuur een offerte en een vraag, ook met foto's en vanaf een telefoon. Kijk ook in de spam.
 - Haal in alle pagina's de regel met `noindex` weg, anders toont Google de site niet.
 - De links naar projecten, stucwerk binnen en buiten, Over de Haas, In de media en privacy openen de huidige website. Die pagina's moeten er zijn voordat de oude site weg mag.
 - Zorg dat de oude adressen `/specialisme` en `/diensten/stucwerk-...` op de nieuwe pagina's uitkomen.
